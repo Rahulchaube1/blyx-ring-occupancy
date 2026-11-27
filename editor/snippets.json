@@ -1,0 +1,12 @@
+{
+  "ring_occupancy": {
+    "prefix": "ring_occupancy",
+    "body": "ring_occupancy(${1:read_pos}, ${2:write_pos}, ${3:size})",
+    "description": "Ring Occupancy \u00b7 Count occupied slots in a one-empty-slot circular queue with wrapped read and write cursors."
+  },
+  "Import ring_occupancy": {
+    "prefix": "use_ring_occupancy",
+    "body": "use vendor::ring_occupancy::ring_occupancy;",
+    "description": "Import the installed Ring Occupancy module"
+  }
+}
